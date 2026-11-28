@@ -99,10 +99,3 @@ DeepDive/
 - Collision detection: circle vs circle and circle vs rectangle (bounding shapes)
 - Bitmap text for the HUD
 
-## Suggested timeline (from your proposal)
-
-| Date | Work |
-|---|---|
-| 8 Nov 2026 | Progress update: show the running game with obstacles and oxygen |
-| 8–20 Nov | Polish and testing: tune difficulty, screenshots, bug fixing |
-| 25 Nov 2026 | Final submission: demo video, source code + README, slides |
