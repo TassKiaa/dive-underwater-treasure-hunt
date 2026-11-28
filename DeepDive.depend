@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1795845090 source:c:\users\acer\downloads\deepdive\deepdive\src\main.cpp
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<string>
+	<vector>
+	<windows.h>
+	<mmsystem.h>
+	<GL/glut.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<vector>
+
+1444795092 c:\users\acer\appdata\local\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1444795092 c:\users\acer\appdata\local\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
