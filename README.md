@@ -37,7 +37,7 @@ DeepDive/
 │   ├── DeepDive.exe        <- built program
 │   └── freeglut.dll        <- copy here so the .exe can run
 ├── docs/
-│   ├── Deep_Dive331_352.pdf   <- your proposal
+│   ├── Deep_Dive331_352.pdf   <-  proposal
 │   └── screenshots/        <- screenshots for the report/slides
 ├── demo/                   <- demo video (final submission)
 └── README.md
