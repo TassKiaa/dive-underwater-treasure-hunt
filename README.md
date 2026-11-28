@@ -88,7 +88,7 @@ DeepDive/
 | `timer()` | Animation loop using `glutTimerFunc` (about 60 FPS) |
 | `keyDown/keyUp/special*` | Keyboard input (arrows + WASD, smooth held-key movement) |
 
-## Graphics concepts used (for your viva / report)
+## Graphics concepts used
 
 - 2D orthographic projection: `gluOrtho2D(0, 1000, 0, 650)`
 - Primitives: `GL_TRIANGLE_FAN` (circles/ellipses), `GL_QUADS`, `GL_TRIANGLES`, `GL_LINE_STRIP`, `GL_POLYGON`
